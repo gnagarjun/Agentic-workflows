@@ -86,6 +86,8 @@ pip install requests
 
 #### 3. Spring PetClinic (Java Project)
 
+Spring PetClinic Java project used for analysis : https://github.com/spring-projects/spring-petclinic
+
 ```bash
 # Already in the repo, but ensure dependencies are installed
 mvn clean install -DskipTests
@@ -177,7 +179,7 @@ Edit controller.py and set:
 ```python
 DRY_RUN = True  # Changes won't be executed, only logged
 ```
-# Mistral is supported on Python 3.11 specifically or earlier. 
+
 Then run:
 ```bash
 python3.11 agentic/controller.py
